@@ -19,6 +19,7 @@ Here are the steps I follow to create a distribution.
 16. explorer .
 
 Using the Windows Explorer window:
+
 17. right-click on "TEM Analysis v<VERSION>"
 18. 7-Zip -> Add to "TEM Analysis v<VERSION>.zip"
 19. right-click on "TEM Analysis v<VERSION>.zip"
