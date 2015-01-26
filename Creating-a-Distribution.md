@@ -19,9 +19,9 @@ Here are the steps I follow to create a distribution.
 
 Using the Windows Explorer window:
 
-17. right-click on "TEM Analysis v<VERSION>"
-18. 7-Zip -> Add to "TEM Analysis v<VERSION>.zip"
-19. right-click on "TEM Analysis v<VERSION>.zip"
-20. rename "TEM.Analysis.v<VERSION>.zip"
+17. right-click on "TEM Analysis v\<VERSION\>"
+18. 7-Zip -> Add to "TEM Analysis v\<VERSION\>.zip"
+19. right-click on "TEM Analysis v\<VERSION\>.zip"
+20. rename "TEM.Analysis.v\<VERSION\>.zip"
 
 The zip file can then be uploaded to the release page on Github.
