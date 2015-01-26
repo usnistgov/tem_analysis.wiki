@@ -5,18 +5,17 @@ Here are the steps I follow to create a distribution.
 2. Update tem_analysis (git pull)
 3. cd centroid/build
 4. mingw32-make
-5. cd build
-6. mkdir "TEM Analysis v<VERSION>"
-7. cd "TEM Analysis v<VERSION>"
-8. xcopy ..\..\deploy_dependencies\windows . /E
-9. xcopy ..\..\..\ImageJ ImageJ /I /E
-10. move plugins\platforms .
-11. move bin\*.* .
-12. rmdir bin
-13. copy ..\plugins\*.dll plugins
-14. copy ..\centroid.exe .
-15. cd ..
-16. explorer .
+5. mkdir "TEM Analysis v\<VERSION\>"
+6. cd "TEM Analysis v\<VERSION\>"
+7. xcopy ..\\..\\deploy_dependencies\windows . /E
+8. xcopy ..\\..\\..\\ImageJ ImageJ /I /E
+9. move plugins\platforms .
+10. move bin\\*.* .
+11. rmdir bin
+12. copy ..\\plugins\\*.dll plugins
+13. copy ..\\centroid.exe .
+14. cd ..
+15. explorer .
 
 Using the Windows Explorer window:
 
