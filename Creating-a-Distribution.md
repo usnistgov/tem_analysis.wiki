@@ -10,7 +10,7 @@ Here are the steps I follow to create a distribution.
 7. xcopy ..\\..\\deploy_dependencies\windows . /E
 8. xcopy ..\\..\\..\\ImageJ ImageJ /I /E
 9. move plugins\platforms .
-10. move bin\\*.* .
+10. move bin\\\*.\* .
 11. rmdir bin
 12. copy ..\\plugins\\*.dll plugins
 13. copy ..\\centroid.exe .
