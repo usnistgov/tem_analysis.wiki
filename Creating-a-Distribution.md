@@ -8,7 +8,7 @@ Here are the steps I follow to create a distribution.
 5. mkdir "TEM Analysis v\<VERSION\>"
 6. cd "TEM Analysis v\<VERSION\>"
 7. xcopy ..\\..\\deploy_dependencies\windows . /E
-8. xcopy ..\\..\\..\\ImageJ ImageJ /I /E
+8. xcopy ..\\..\\..\\sdk\\ImageJ ImageJ /I /E
 9. move plugins\platforms .
 10. move bin\\\*.\* .
 11. rmdir bin
