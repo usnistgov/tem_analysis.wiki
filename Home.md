@@ -1,3 +1,3 @@
 # Documentation
 
-[[Creating a Distribution|creating-a-distribution]]
+[[Creating a Release|creating-a-release]]
