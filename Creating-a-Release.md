@@ -1,7 +1,6 @@
-Here are the steps I follow to create a distribution.
+Here are the steps to create a release:
 
-1. Log in to sparko.cam.nist.gov (Windows 7 machine in the VisLab)
-2. Start a Qt 5.3 for Desktop (MinGW 4.8 32bit) shell (in the start menu under Qt -> 5.3)
+1. Start a Qt 5.8 for Desktop (MinGW 5.3.0 32bit) shell (in the start menu under Qt -> 5.8)
 2. Update tem_analysis (git pull)
 3. cd centroid/build
 4. mingw32-make
